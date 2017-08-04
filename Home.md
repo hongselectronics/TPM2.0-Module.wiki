@@ -13,3 +13,4 @@ This breakout board is based around the [Infineon SLB9665 TPM2.0](https://www.in
 
 Installed on my new personal (Gaming) PC:
 
+![](https://github.com/hongselectronics/TPM2.0-Module/blob/master/TPM_Installed_PC.jpg)
