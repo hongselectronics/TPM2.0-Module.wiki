@@ -4,6 +4,10 @@
 
 A [Trusted Platform Module (TPM)](https://en.wikipedia.org/wiki/Trusted_Platform_Module) breakout board and module compatible with most modern PC motherboards that have a [Low Pin Count (LPC) Bus](https://en.wikipedia.org/wiki/Low_Pin_Count), usually a 20 pin header.
 
+### Why I made it
+
+I recently built a "Gaming" PC and one of the components I noticed not populated on the motherboard was the TPM. Up to this point, every computer (All Laptops) I have purchased has had a TPM pre-packaged. Yes I could have bought this module for $20 - $50, but I found this as an opportunity to play around with Eagle CAD and build another PCB! The total cost of the module ended up being below $15, and it was pretty satisfying to have a Hong's Electronics product in my new PC.
+
 ### Current Developments
 
 A board for security research is currently in development, it will feature test points and pads that can be easily accessed to monitor with an Oscilloscope, Chip Whisperer, or other hardware side channel analysis tools.
