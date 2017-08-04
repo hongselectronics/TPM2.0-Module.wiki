@@ -6,7 +6,7 @@ A board for security research is currently in development, it will feature test 
 
 This breakout board is based around the [Infineon SLB9665 TPM2.0](https://www.infineon.com/dgdl/Infineon-TPM+SLB+9665-DS-v10_15-EN.pdf?fileId=5546d4625185e0e201518b83d9273d87)
 
-The Infineon SLB9665 is [NIST FIPS 140-2 Level 1 compliant](http://csrc.nist.gov/groups/STM/cmvp/documents/140-1/140sp/140sp2556.pdf)
+The Infineon SLB9665 is [NIST FIPS 140-2 Level 1 compliant](http://csrc.nist.gov/groups/STM/cmvp/documents/140-1/140sp/140sp2556.pdf), tables 6, 7, and 8 detail approved cryptographic functions supported by the TPM.
 
 ![Board Top View](https://644db4de3505c40a0444-327723bce298e3ff5813fb42baeefbaa.ssl.cf1.rackcdn.com/b4adfc460e5c0628bb4ad669562ea073.png)
 
