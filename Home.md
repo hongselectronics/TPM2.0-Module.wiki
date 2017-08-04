@@ -1,4 +1,4 @@
-# TPM2.0-Module
+## TPM2.0-Module
 
 A [Trusted Platform Module (TPM)](https://en.wikipedia.org/wiki/Trusted_Platform_Module) breakout board and module compatible with most modern PC motherboards that have a [Low Pin Count (LPC) Bus](https://en.wikipedia.org/wiki/Low_Pin_Count), usually a 20 pin header.
 
