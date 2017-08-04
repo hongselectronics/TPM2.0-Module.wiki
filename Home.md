@@ -18,6 +18,10 @@ Assembled (Prototype) Units:
 
 # Example of Installation
 
+Find the TPM Header on your motherboard (Usually labeled):
+
+![](https://github.com/hongselectronics/TPM2.0-Module/blob/master/Example_TPM_Header.jpg)
+
 Installed on my new personal (Gaming) PC:
 
 ![](https://github.com/hongselectronics/TPM2.0-Module/blob/master/TPM_Installed_PC.jpg)
