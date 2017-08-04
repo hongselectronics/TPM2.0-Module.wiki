@@ -10,3 +10,6 @@ This breakout board is based around the [Infineon SLB9665 TPM2.0](https://www.in
 
 
 ![Board Bottom View](https://644db4de3505c40a0444-327723bce298e3ff5813fb42baeefbaa.ssl.cf1.rackcdn.com/019dd968c2cf62de49fa7fd97b5da115.png)
+
+Installed on my new personal (Gaming) PC:
+
