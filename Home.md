@@ -24,15 +24,15 @@ The Infineon SLB9665 is [NIST FIPS 140-2 Level 1 compliant](http://csrc.nist.gov
 
 # Example of Installation
 
-Find the TPM Header on your motherboard (Usually labeled):
+### Find the TPM Header on your motherboard (Usually labeled):
 
 ![](https://github.com/hongselectronics/TPM2.0-Module/blob/master/Example_TPM_Header.jpg)
 
-Installed on my new personal (Gaming) PC:
+### Installed on my new personal (Gaming) PC:
 
 ![](https://github.com/hongselectronics/TPM2.0-Module/blob/master/TPM_Installed_PC.jpg)
 
-BIOS:
+### BIOS:
 
 ![](https://github.com/hongselectronics/TPM2.0-Module/blob/master/TPM_BIOS_Setting.jpg)
 
