@@ -1,10 +1,14 @@
-## TPM2.0-Module
+# TPM2.0-Module
 
 A [Trusted Platform Module (TPM)](https://en.wikipedia.org/wiki/Trusted_Platform_Module) breakout board and module compatible with most modern PC motherboards that have a [Low Pin Count (LPC) Bus](https://en.wikipedia.org/wiki/Low_Pin_Count), usually a 20 pin header.
 
 A board for security research is currently in development, it will feature test points and pads that can be easily accessed to monitor with an Oscilloscope, Chip Whisperer, or other hardware side channel analysis tools.
 
+### TPM IC
+
 This breakout board is based around the [Infineon SLB9665 TPM2.0](https://www.infineon.com/dgdl/Infineon-TPM+SLB+9665-DS-v10_15-EN.pdf?fileId=5546d4625185e0e201518b83d9273d87)
+
+### NIST Certification
 
 The Infineon SLB9665 is [NIST FIPS 140-2 Level 1 compliant](http://csrc.nist.gov/groups/STM/cmvp/documents/140-1/140sp/140sp2556.pdf), tables 6, 7, and 8 detail approved cryptographic functions supported by the TPM.
 
