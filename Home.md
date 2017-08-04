@@ -17,7 +17,7 @@ The Infineon SLB9665 is [NIST FIPS 140-2 Level 1 compliant](http://csrc.nist.gov
 
 ![Board Bottom View](https://644db4de3505c40a0444-327723bce298e3ff5813fb42baeefbaa.ssl.cf1.rackcdn.com/019dd968c2cf62de49fa7fd97b5da115.png)
 
-Assembled (Prototype) Units:
+### Assembled (Prototype) Units:
 
 ![](https://github.com/hongselectronics/TPM2.0-Module/blob/master/TPM_Proto_Production.jpg)
 
