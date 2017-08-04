@@ -1,6 +1,10 @@
 # TPM2.0-Module
 
+### Introduction
+
 A [Trusted Platform Module (TPM)](https://en.wikipedia.org/wiki/Trusted_Platform_Module) breakout board and module compatible with most modern PC motherboards that have a [Low Pin Count (LPC) Bus](https://en.wikipedia.org/wiki/Low_Pin_Count), usually a 20 pin header.
+
+### Current Developments
 
 A board for security research is currently in development, it will feature test points and pads that can be easily accessed to monitor with an Oscilloscope, Chip Whisperer, or other hardware side channel analysis tools.
 
