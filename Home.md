@@ -16,6 +16,9 @@ A board for security research is currently in development, it will feature test 
 
 This breakout board is based around the [Infineon SLB9665 TPM2.0](https://www.infineon.com/dgdl/Infineon-TPM+SLB+9665-DS-v10_15-EN.pdf?fileId=5546d4625185e0e201518b83d9273d87)
 
+Want a DIY option? Order direct from OSHPark here:
+<a href="https://oshpark.com/shared_projects/h6gDzXxI"><img src="https://oshpark.com/assets/badge-5b7ec47045b78aef6eb9d83b3bac6b1920de805e9a0c227658eac6e19a045b9c.png" alt="Order from OSH Park"></img></a>
+
 ### NIST Certification
 
 The Infineon SLB9665 is [NIST FIPS 140-2 Level 1 compliant](http://csrc.nist.gov/groups/STM/cmvp/documents/140-1/140sp/140sp2556.pdf), tables 6, 7, and 8 detail approved cryptographic functions supported by the TPM.
@@ -29,7 +32,6 @@ The Infineon SLB9665 is [NIST FIPS 140-2 Level 1 compliant](http://csrc.nist.gov
 
 ![](https://github.com/hongselectronics/TPM2.0-Module/blob/master/TPM_Proto_Production.jpg)
 
-<a href="https://oshpark.com/shared_projects/h6gDzXxI"><img src="https://oshpark.com/assets/badge-5b7ec47045b78aef6eb9d83b3bac6b1920de805e9a0c227658eac6e19a045b9c.png" alt="Order from OSH Park"></img></a>
 # Example of Installation
 
 ### Find the TPM Header on your motherboard (Usually labeled):
