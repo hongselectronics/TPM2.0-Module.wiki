@@ -51,3 +51,6 @@ The Infineon SLB9665 is [NIST FIPS 140-2 Level 1 compliant](http://csrc.nist.gov
 
 ![](https://github.com/hongselectronics/TPM2.0-Module/blob/master/TPM_Book.jpg)
 
+A Practical Guide to TPM 2.0: Using the Trusted Platform Module in the New Age of Security 
+by Will Arthur et al. 
+Link: http://a.co/geJLQ1l
